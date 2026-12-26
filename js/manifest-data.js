@@ -54,8 +54,8 @@ window.QELION_MANIFEST = {
           "labelKey": "artWinNsis",
           "file": "Qelion.VPN_2.0.0_x64-setup.exe",
           "sourcePath": "apps/windows/release/Qelion VPN_2.0.0_x64-setup.exe",
-          "bytes": 5871257,
-          "sha256": "5C18542CC7400D23680A665E8C410D8B3D4B47EB3E776204EBCA66950F7B8B2B",
+          "bytes": 5873020,
+          "sha256": "73EE90DA5B07347D27BB8C26C748F2366CD4162FCBBCE3D9922A79C4B6BFAB4E",
           "primary": true,
           "signed": false
         },
@@ -65,7 +65,7 @@ window.QELION_MANIFEST = {
           "file": "Qelion.VPN_2.0.0_x64_en-US.msi",
           "sourcePath": "apps/windows/release/Qelion VPN_2.0.0_x64_en-US.msi",
           "bytes": 7622656,
-          "sha256": "2E28FF23EC15322051C240419FEC5653DB0E29AD116BF6109B6181D3DA00D1E4",
+          "sha256": "829A07C8FE51A75AD4DA1F6691667A670234D25016B6B7B8BCC712C7C5C8CD00",
           "primary": false,
           "signed": false
         },
@@ -74,8 +74,8 @@ window.QELION_MANIFEST = {
           "labelKey": "artWinPortable",
           "file": "QelionVPN-2.0.0-Portable-x64.zip",
           "sourcePath": "apps/windows/release/QelionVPN-2.0.0-Portable-x64.zip",
-          "bytes": 7291587,
-          "sha256": "0BA093382F43AA60A1CEE2ECEC584EA84C79A9F96A6B529FCC3C3ED1CAA3E062",
+          "bytes": 7292859,
+          "sha256": "9168B9D9118E6B1806976647EA62464FAE464F835321B9B0228F48BCB1409BE7",
           "primary": false,
           "signed": false
         }
