@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "product": "Qelion VPN",
   "releaseTag": "v2.0.0",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-28",
   "siteBaseUrl": "https://qelion-vpn.pages.dev",
   "downloadBaseUrl": "https://github.com/unsnu-hash/qelion-releases/releases/download/v2.0.0",
   "releasesRepoUrl": "https://github.com/unsnu-hash/qelion-releases",
@@ -53,8 +53,8 @@
           "labelKey": "artWinNsis",
           "file": "Qelion.VPN_2.0.0_x64-setup.exe",
           "sourcePath": "apps/windows/release/Qelion VPN_2.0.0_x64-setup.exe",
-          "bytes": 5873020,
-          "sha256": "73EE90DA5B07347D27BB8C26C748F2366CD4162FCBBCE3D9922A79C4B6BFAB4E",
+          "bytes": 6227233,
+          "sha256": "9E4D8B67703A2C31515A244C306FE7CB06322A710524510B15B18E83412701C6",
           "primary": true,
           "signed": false
         },
@@ -63,8 +63,8 @@
           "labelKey": "artWinMsi",
           "file": "Qelion.VPN_2.0.0_x64_en-US.msi",
           "sourcePath": "apps/windows/release/Qelion VPN_2.0.0_x64_en-US.msi",
-          "bytes": 7622656,
-          "sha256": "829A07C8FE51A75AD4DA1F6691667A670234D25016B6B7B8BCC712C7C5C8CD00",
+          "bytes": 8224768,
+          "sha256": "AB01C0D45DD7562FFFBB5F1E99FD1E86B360520DB4415DE41BF7F5BBB3671010",
           "primary": false,
           "signed": false
         },
@@ -73,8 +73,8 @@
           "labelKey": "artWinPortable",
           "file": "QelionVPN-2.0.0-Portable-x64.zip",
           "sourcePath": "apps/windows/release/QelionVPN-2.0.0-Portable-x64.zip",
-          "bytes": 7292859,
-          "sha256": "9168B9D9118E6B1806976647EA62464FAE464F835321B9B0228F48BCB1409BE7",
+          "bytes": 7717406,
+          "sha256": "1199BCB8021E621B64489A187931110D6E60EA9D7EAB27BAD02DAD0938E5F5D2",
           "primary": false,
           "signed": false
         }
@@ -108,23 +108,21 @@
       "osKey": "android",
       "titleKey": "platAndroidTitle",
       "descKey": "platAndroidDesc",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "reqKey": "reqAndroid",
-      "status": "beta",
+      "status": "available",
       "artifacts": [
         {
-          "id": "android-aab",
-          "labelKey": "artAndroidAab",
-          "file": "app-release.aab",
-          "sourcePath": "apps/android/app/build/outputs/bundle/release/app-release.aab",
-          "bytes": 21133195,
-          "sha256": "EDB79DD5ACA0520F7854888979CD7D6E2EF737C0A52BAED45B3ECAFA6797A5B5",
-          "primary": false,
-          "signed": true,
-          "playOnly": true
+          "id": "android-apk",
+          "labelKey": "artAndroidApk",
+          "file": "QelionVPN-2.0.0-android.apk",
+          "sourcePath": "apps/android/app/build/outputs/apk/direct/release/app-direct-release.apk",
+          "bytes": 10654260,
+          "sha256": "3BBF455A2C96E7FB3C19CE8B54515C69CD2C996A00F708F77B8A904B3D178361",
+          "primary": true,
+          "signed": true
         }
-      ],
-      "pendingNoteKey": "androidPendingSignedApk"
+      ]
     },
     {
       "id": "chrome",

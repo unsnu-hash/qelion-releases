@@ -1,17 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Qelion VPN">
   <defs>
-    <radialGradient id="f-bg" cx="28%" cy="20%" r="85%">
+    <radialGradient id="fl-bg" cx="30%" cy="22%" r="86%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="56%" stop-color="#F4F7FC"/>
+      <stop offset="100%" stop-color="#E2E9F6"/>
+    </radialGradient>
+    <linearGradient id="fl-grad" x1="120" y1="120" x2="390" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4338CA"/>
+      <stop offset="38%" stop-color="#4F46E5"/>
+      <stop offset="76%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <radialGradient id="fd-bg" cx="28%" cy="20%" r="85%">
       <stop offset="0%" stop-color="#17213B"/>
       <stop offset="100%" stop-color="#060911"/>
     </radialGradient>
-    <linearGradient id="f-grad" x1="120" y1="120" x2="390" y2="390" gradientUnits="userSpaceOnUse">
+    <linearGradient id="fd-grad" x1="120" y1="120" x2="390" y2="390" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#A5B4FC"/>
       <stop offset="35%" stop-color="#6366F1"/>
       <stop offset="72%" stop-color="#14B8A6"/>
       <stop offset="100%" stop-color="#5EEAD4"/>
     </linearGradient>
+    <style>
+      .icon-dark { display: none; }
+      @media (prefers-color-scheme: light) {
+        .icon-light { display: none; }
+        .icon-dark { display: inline; }
+      }
+    </style>
   </defs>
-  <rect width="512" height="512" rx="116" fill="url(#f-bg)"/>
-  <circle cx="248" cy="248" r="108" fill="none" stroke="url(#f-grad)" stroke-width="52"/>
-  <line x1="310" y1="310" x2="372" y2="372" stroke="url(#f-grad)" stroke-width="52" stroke-linecap="round"/>
+  <!-- Default / dark tab bar: light pearl icon -->
+  <g class="icon-light">
+    <rect width="512" height="512" rx="116" fill="url(#fl-bg)" stroke="rgba(15,23,42,0.16)" stroke-width="10"/>
+    <circle cx="248" cy="248" r="108" fill="none" stroke="url(#fl-grad)" stroke-width="52"/>
+    <line x1="310" y1="310" x2="372" y2="372" stroke="url(#fl-grad)" stroke-width="52" stroke-linecap="round"/>
+  </g>
+  <!-- Light tab bar: dark Obsidian icon -->
+  <g class="icon-dark">
+    <rect width="512" height="512" rx="116" fill="url(#fd-bg)"/>
+    <circle cx="248" cy="248" r="108" fill="none" stroke="url(#fd-grad)" stroke-width="52"/>
+    <line x1="310" y1="310" x2="372" y2="372" stroke="url(#fd-grad)" stroke-width="52" stroke-linecap="round"/>
+  </g>
 </svg>
